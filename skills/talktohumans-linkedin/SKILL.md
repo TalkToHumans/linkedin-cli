@@ -35,6 +35,7 @@ The playbooks are shared with the TalkToHumans MCP. Translate each tool to its c
 | `find_email` / `find_phone` | `tth contacts find-email <contact-id>` / `find-phone <contact-id>` |
 | `list_companies` | `tth companies list` |
 | `search_people` | `tth people search` |
+| `search_jobs` | `tth jobs search` |
 | `list_content` / `update_content` | `tth content list` / `update <content-id>` |
 | `import_content` / `import_content_engagers` | `tth content import <urls…>` / `tth content import-engagers` |
 | `find_content` | `tth content find <contact-id>` |
